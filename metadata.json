@@ -1,0 +1,6 @@
+{
+  "name": "读懂 Matter 协议",
+  "description": "科普 Matter 协议在智能家居中的两种主要接入方式：桥接接入与原生支持。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
